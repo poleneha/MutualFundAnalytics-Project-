@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ title }}</title>
+</head>
+<body style="font-family: Arial, sans-serif;">
+    <h1>{{ title }}</h1>
+    <p><strong>Period:</strong> {{ week }}</p>
+
+    <table border="1" cellpadding="8" cellspacing="0">
+        <tr><th>Total Funds</th><td>{{ total_funds }}</td></tr>
+        <tr><th>Top Fund</th><td>{{ top_fund }}</td></tr>
+        <tr><th>Average Return</th><td>{{ avg_return }}</td></tr>
+        <tr><th>Best Category</th><td>{{ best_category }}</td></tr>
+        <tr><th>Risk Level</th><td>{{ risk_level }}</td></tr>
+    </table>
+
+    <p>This report was generated automatically by the Mutual Fund Analytics project.</p>
+</body>
+</html>

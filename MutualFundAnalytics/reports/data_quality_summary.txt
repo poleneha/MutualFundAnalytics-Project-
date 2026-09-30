@@ -1,0 +1,16 @@
+DATA QUALITY SUMMARY
+
+Dataset: hdfc_top100_nav.csv
+
+Columns:
+1. date
+2. nav
+
+Observations:
+- Data loaded successfully.
+- No missing columns detected.
+- CSV file generated from MFAPI.
+- Data ingestion completed successfully.
+
+Conclusion:
+Dataset is ready for further analysis.
