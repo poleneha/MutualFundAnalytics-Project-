@@ -4,9 +4,8 @@ Project Overview
 
 This project fetches mutual fund Net Asset Value (NAV) data from the MFAPI and performs basic data ingestion and data quality checks. It demonstrates an automated data collection workflow using Python.
 
-## Folder Structure
+Folder Structure
 
-```text
 MutualFundAnalytics/
 ├── data/
 │   ├── raw/
@@ -47,15 +46,15 @@ Key Features
 
 How to Run
 
-Install dependencies:
+1. Install dependencies
 
 pip install pandas requests
 
-Run the NAV fetching script:
+2. Run the NAV fetching script
 
 python scripts/live_nav_fetch.py
 
-Run the data ingestion script:
+3. Run the data ingestion script
 
 python scripts/data_ingestion.py
 
@@ -63,6 +62,5 @@ Author
 
 Neha Pole
 
-GitHub: https://github.com/poleneha
-
-LinkedIn: https://www.linkedin.com/in/neha-pole-586a4335b/
+- GitHub: "poleneha" (https://github.com/poleneha)
+- LinkedIn: "Neha Pole" (https://www.linkedin.com/in/neha-pole-586a4335b/)
