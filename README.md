@@ -7,6 +7,7 @@ This project fetches mutual fund Net Asset Value (NAV) data from the MFAPI and p
 
 ## Folder Structure
 
+```text
 MutualFundAnalytics/
 ├── data/
 │   ├── raw/
