@@ -47,18 +47,17 @@ Key Features
 - Basic data quality checks.
 - Generation of a data quality report.
 
-
 How to Run
 
-1. Install dependencies
+1. Install Dependencies
 
 pip install pandas requests
 
-2. Run the NAV fetching script
+2. Run the NAV Fetching Script
 
 python scripts/live_nav_fetch.py
 
-3. Run the data ingestion script
+3. Run the Data Ingestion Script
 
 python scripts/data_ingestion.py
 
