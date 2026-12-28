@@ -4,8 +4,10 @@ Project Overview
 
 This project fetches mutual fund Net Asset Value (NAV) data from the MFAPI and performs basic data ingestion and data quality checks. It demonstrates an automated data collection workflow using Python.
 
-Folder Structure
 
+## Folder Structure
+
+```text
 MutualFundAnalytics/
 ├── data/
 │   ├── raw/
@@ -16,6 +18,7 @@ MutualFundAnalytics/
 ├── reports/
 │   └── data_quality_summary.txt
 └── README.md
+
 
 Technologies Used
 
