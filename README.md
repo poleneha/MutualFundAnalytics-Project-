@@ -47,6 +47,7 @@ Key Features
 - Basic data quality checks.
 - Generation of a data quality report.
 
+
 How to Run
 
 1. Install dependencies
