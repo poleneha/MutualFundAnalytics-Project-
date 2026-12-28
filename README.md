@@ -1,87 +1,66 @@
-Mutual Fund Analytics Dashboard
+Mutual Fund Analytics
 
 Project Overview
 
-A data analytics project focused on the Indian mutual fund industry. This project analyzes mutual fund performance, Assets Under Management (AUM), Net Asset Value (NAV), investor transactions, SIP inflows, fund categories, and portfolio trends to generate meaningful business insights.
+This project fetches mutual fund Net Asset Value (NAV) data from the MFAPI and performs basic data ingestion and data quality checks. It demonstrates an automated data collection workflow using Python.
 
-Objectives
+Folder Structure
 
-- Analyze mutual fund performance and historical NAV trends.
-- Track AUM and fund house-wise market distribution.
-- Evaluate monthly SIP inflows and investor activity.
-- Compare scheme performance against benchmark indices.
-- Identify trends in investor portfolios and fund categories.
-- Present insights through interactive dashboards and visualizations.
+MutualFundAnalytics/
+│
+├── data/
+│   ├── raw/
+│   └── processed/
+│
+├── scripts/
+│   ├── live_nav_fetch.py
+│   └── data_ingestion.py
+│
+├── reports/
+│   └── data_quality_summary.txt
+│
+└── README.md
 
 Technologies Used
 
 - Python
-- SQL
-- Pandas & NumPy
-- Streamlit
-- Matplotlib
-- Plotly
-- Jupyter Notebook
+- Pandas
+- Requests
+- MFAPI
 
-Project Structure
+Project Workflow
 
-MutualFundAnalytics/
-├── data/
-│   ├── raw/
-│   └── processed/
-├── email/
-├── notebooks/
-├── reports/
-├── scripts/
-├── simulation/
-├── sql/
-├── streamlit/
-├── README.md
-└── requirements.txt
+1. Fetch mutual fund NAV data from MFAPI.
+2. Save the retrieved data in CSV format.
+3. Perform data ingestion using Python.
+4. Generate a data quality summary report.
 
-Key Analysis Areas
+Project Output
 
-1. Mutual Fund Performance Analysis
-2. NAV Trend Analysis
-3. AUM & Fund House Analysis
-4. SIP Inflow Analysis
-5. Category-wise Investment Analysis
-6. Investor Transaction Analysis
-7. Portfolio Holdings Analysis
-8. Benchmark Comparison
+- Raw NAV Data: "data/raw/hdfc_top100_nav.csv"
+- Data Quality Report: "reports/data_quality_summary.txt"
 
 Key Features
 
-- Data cleaning and preprocessing.
-- Exploratory Data Analysis (EDA).
-- Financial performance analysis.
-- Interactive Streamlit dashboard.
-- Data-driven visualizations.
-- Benchmark and portfolio comparisons.
+- Live NAV data fetching through MFAPI.
+- Automated CSV data storage.
+- Data ingestion using Python and Pandas.
+- Basic data quality checks.
+- Generation of a data quality report.
 
-Installation & Setup
-
-Clone the repository:
-
-git clone YOUR_GITHUB_REPOSITORY_URL
-
-Navigate to the project directory:
-
-cd MutualFundAnalytics
+How to Run
 
 Install dependencies:
 
-pip install -r requirements.txt
+pip install pandas requests
 
-Run the Streamlit application:
+Run the NAV fetching script:
 
-streamlit run streamlit/app.py
+python scripts/live_nav_fetch.py
 
-Note: Update the application file path if your Streamlit entry-point file has a different name.
+Run the data ingestion script:
 
-Project Type
-
-Data Analytics | Financial Analytics | Mutual Fund Analysis
+python scripts/data_ingestion.py
 
 Author
 
